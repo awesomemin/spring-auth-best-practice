@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: spring-auth-best-practice
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+security:
+  jwt:
+    secret: "this_is_example_secret_and_i_am_so_awesome"
